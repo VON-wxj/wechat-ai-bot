@@ -1,0 +1,21 @@
+{
+  "name": "wechat-bot",
+  "version": "1.0.0",
+  "description": "WeChat chatbot powered by DeepSeek",
+  "type": "module",
+  "scripts": {
+    "start": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@types/qrcode": "^1.5.6",
+    "dotenv": "^16.4.7",
+    "openai": "^4.87.3",
+    "qrcode": "^1.5.4",
+    "tsx": "^4.19.2",
+    "wechaty": "^1.20.2",
+    "wechaty-puppet-wechat4u": "^1.14.14"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3"
+  }
+}
